@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\bin\Debug\net9.0\Sam20V11.exe
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\bin\Debug\net9.0\Sam20V11.deps.json
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\bin\Debug\net9.0\Sam20V11.runtimeconfig.json
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\bin\Debug\net9.0\Sam20V11.dll
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\bin\Debug\net9.0\Sam20V11.pdb
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.sourcelink.json
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.dll
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\refint\Sam20V11.dll
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.pdb
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\Sam20V11.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam20V11\obj\Debug\net9.0\ref\Sam20V11.dll

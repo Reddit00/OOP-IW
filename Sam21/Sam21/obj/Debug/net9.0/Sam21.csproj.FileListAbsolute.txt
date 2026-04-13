@@ -1,0 +1,5 @@
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam21\Sam21\obj\Debug\net9.0\Sam21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam21\Sam21\obj\Debug\net9.0\Sam21.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam21\Sam21\obj\Debug\net9.0\Sam21.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam21\Sam21\obj\Debug\net9.0\Sam21.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam21\Sam21\obj\Debug\net9.0\Sam21.sourcelink.json

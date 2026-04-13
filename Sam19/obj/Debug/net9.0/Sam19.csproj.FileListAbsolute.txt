@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\bin\Debug\net9.0\Sam19.exe
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\bin\Debug\net9.0\Sam19.deps.json
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\bin\Debug\net9.0\Sam19.runtimeconfig.json
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\bin\Debug\net9.0\Sam19.dll
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\bin\Debug\net9.0\Sam19.pdb
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.dll
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\refint\Sam19.dll
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.pdb
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\Sam19.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Самостійні ооп\OOP-IW\Sam19\obj\Debug\net9.0\ref\Sam19.dll
